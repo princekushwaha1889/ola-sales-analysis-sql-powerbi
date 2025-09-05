@@ -1,0 +1,18 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Data (ignore raw data, only keep samples if needed)
+data/
+
+# Power BI temp files
+*.pbix.tmp
+*.pbit
+
+# Reports backup (if Word creates temp files like ~$Report.docx)
+~$*.docx
+~$*.xlsx
+~$*.pptx
