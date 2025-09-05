@@ -6,7 +6,7 @@ Thumbs.db
 .vscode/
 
 # Data (ignore raw data, only keep samples if needed)
-data/
+# data/
 
 # Power BI temp files
 *.pbix.tmp
